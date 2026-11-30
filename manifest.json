@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29T01:15:07Z",
+  "generated_at": "2026-11-30T01:55:43Z",
   "branch": "main",
   "count": 34,
-  "total_size": 1385985,
+  "total_size": 1386007,
   "files": [
     {
       "name": "AI.srs",
@@ -174,8 +174,8 @@
     },
     {
       "name": "ProxyGFWlist.srs",
-      "size": 28616,
-      "sha256": "3197d8ed5ccb876e73bcf6f086f938ee73af741fe768a3a6d41dad8973dc4487",
+      "size": 28638,
+      "sha256": "7947a619d44e31e5f6029949116d90939bc013345065030f71b9be029d5f4552",
       "raw": "https://raw.githubusercontent.com/seklure/singbox-rule/main/ruleset/ProxyGFWlist.srs",
       "jsdelivr": "https://cdn.jsdelivr.net/gh/seklure/singbox-rule@main/ruleset/ProxyGFWlist.srs"
     },
