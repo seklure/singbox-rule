@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T23:37:50Z",
+  "generated_at": "2026-12-18T23:41:54Z",
   "branch": "main",
   "count": 34,
-  "total_size": 1375902,
+  "total_size": 1377272,
   "files": [
     {
       "name": "AI.srs",
@@ -174,8 +174,8 @@
     },
     {
       "name": "ProxyGFWlist.srs",
-      "size": 28685,
-      "sha256": "e9a1a37cab7dbbee343ceaf671a0850613718611ffed7f161def1b7c78939699",
+      "size": 28663,
+      "sha256": "504e88971be2e0729e93c81d3fefadc3fbf3ae3c5f9c4bc06fc4cd5674504023",
       "raw": "https://raw.githubusercontent.com/seklure/singbox-rule/main/ruleset/ProxyGFWlist.srs",
       "jsdelivr": "https://cdn.jsdelivr.net/gh/seklure/singbox-rule@main/ruleset/ProxyGFWlist.srs"
     },
@@ -216,15 +216,15 @@
     },
     {
       "name": "XiaoNuoDirect.srs",
-      "size": 426991,
-      "sha256": "418e2ac27ac53b3e6d77a5dd5f65c5ba7887cd0757453fb396cc70069ef67102",
+      "size": 428044,
+      "sha256": "2b3424f71bf64719dd5ee59c4fcb6e9dfeb472a3abdc8f346fbac7343551b7c7",
       "raw": "https://raw.githubusercontent.com/seklure/singbox-rule/main/ruleset/XiaoNuoDirect.srs",
       "jsdelivr": "https://cdn.jsdelivr.net/gh/seklure/singbox-rule@main/ruleset/XiaoNuoDirect.srs"
     },
     {
       "name": "XiaoNuoProxy.srs",
-      "size": 163712,
-      "sha256": "f7ae7f8a16d681a8537fc8dbf07990f7c632f61791e544d4bf88abb10ad39a96",
+      "size": 164051,
+      "sha256": "8a3e6ceee7008c3ca6373252f6accffe8d34221a4d2835066f5718f4b7dd4e7a",
       "raw": "https://raw.githubusercontent.com/seklure/singbox-rule/main/ruleset/XiaoNuoProxy.srs",
       "jsdelivr": "https://cdn.jsdelivr.net/gh/seklure/singbox-rule@main/ruleset/XiaoNuoProxy.srs"
     },
